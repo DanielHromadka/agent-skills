@@ -1,0 +1,14 @@
+name: citrix-teams-message
+description: Automate Daniel's SKODA Citrix web desktop flow and prepare Teams messages safely.
+owner: Daniel
+status: active
+created: 2026-07-15
+runtimes:
+  - openclaw
+  - codex
+  - claude
+  - opencode
+safety:
+  requires_manual_login: true
+  requires_send_confirmation: true
+  stores_secrets: false
