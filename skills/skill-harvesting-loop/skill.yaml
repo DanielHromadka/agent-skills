@@ -1,0 +1,12 @@
+name: skill-harvesting-loop
+description: Capture repeated workflows from Daniel's requests and turn them into reusable active skills synced to the shared repo.
+owner: Daniel
+status: active
+created: 2026-07-15
+runtimes:
+  - openclaw
+  - codex
+  - claude
+  - opencode
+safety:
+  stores_secrets: false
